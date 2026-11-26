@@ -1,0 +1,5 @@
+version=1.0-ant
+versionCode=100
+minApiVersion=101
+targetApiVersion=102
+staticScope=false

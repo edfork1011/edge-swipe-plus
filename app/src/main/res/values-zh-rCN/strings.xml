@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeSwipe +</string>
+    <string name="xposed_description">适用于 ColorOS / AOSP 的单手操作手势重建模块（Root + LSPosed）</string>
+    <string name="master_switch_title">使用单手操作</string>
+    <string name="section_status">服务运行状态</string>
+    <string name="section_handles">控点与屏幕形态</string>
+    <string name="item_left_handle">左控点</string>
+    <string name="item_right_handle">右控点</string>
+    <string name="item_gesture_settings">手势设置</string>
+    <string name="item_animation_settings">动画与外观</string>
+    <string name="item_advanced_settings">高级设置</string>
+    <string name="item_custom_shell">自定义 Shell 指令</string>
+    <string name="item_backup_restore">配置备份与还原</string>
+    <string name="item_diagnostics">服务与诊断状态</string>
+    <string name="item_about">关于</string>
+    <string name="status_checking_short">检测中</string>
+</resources>

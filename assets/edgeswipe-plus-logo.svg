@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="120" height="120" role="img" aria-label="EdgeSwipe + Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E88E5" />
+      <stop offset="100%" stop-color="#0369E8" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="104" height="104" rx="28" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+  <path fill="#FFFFFF" d="M72,30h6v48h-6z" />
+  <path fill="#FFFFFF" d="M62,54 L42,40 L42,49 L30,49 L30,59 L42,59 L42,68 Z" />
+</svg>

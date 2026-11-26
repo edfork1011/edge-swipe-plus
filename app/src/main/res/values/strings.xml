@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeSwipe +</string>
+    <string name="xposed_description">Clean-room EdgeSwipe+ side gesture engine for ColorOS / AOSP (Root + LSPosed)</string>
+    <string name="master_switch_title">Use side gestures</string>
+    <string name="section_status">Status &amp; Diagnostics</string>
+    <string name="section_handles">Handles &amp; Profiles</string>
+    <string name="item_left_handle">Left Handle</string>
+    <string name="item_right_handle">Right Handle</string>
+    <string name="item_gesture_settings">Gesture Settings</string>
+    <string name="item_animation_settings">Animation &amp; Appearance</string>
+    <string name="item_advanced_settings">Advanced Settings</string>
+    <string name="item_custom_shell">Custom Shell Presets</string>
+    <string name="item_backup_restore">Backup &amp; Restore</string>
+    <string name="item_diagnostics">Service Status</string>
+    <string name="item_about">About</string>
+    <string name="status_checking_short">Checking…</string>
+</resources>

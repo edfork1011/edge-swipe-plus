@@ -1,0 +1,11 @@
+# Copy this file to `local.properties` (which is gitignored) before building.
+# NEVER commit `local.properties` or real credentials to version control.
+
+# Path to your Android SDK installation
+sdk.dir=/path/to/Android/Sdk
+
+# GitHub Packages credentials required by `settings.gradle.kts` to resolve
+# `tribalfs/oneui-design` and `sesl-*` artifacts (requires a PAT with `read:packages`).
+# Alternatively, export `GPR_USER` and `GPR_KEY` as environment variables.
+gpr.user=YOUR_GITHUB_USERNAME
+gpr.key=YOUR_GITHUB_PAT_WITH_READ_PACKAGES

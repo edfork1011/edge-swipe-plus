@@ -1,0 +1,43 @@
+# --- Android / Gradle / Kotlin ---
+.gradle/
+.kotlin/
+build/
+*/build/
+captures/
+.cxx/
+.externalNativeBuild/
+app/release/
+app/debug/
+
+# --- Compiled packages & third-party reference APKs ---
+*.apk
+*.aab
+*.ap_
+*.dex
+# Keep Gradle wrapper jar tracked
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Local config, signing keystores & secrets ---
+local.properties
+*.jks
+*.keystore
+keystore.properties
+key.properties
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+
+# --- Editors, OS & logs ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.log
+*.hprof
